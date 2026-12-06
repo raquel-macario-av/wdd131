@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Avalie um produto instalado: nota geral, recursos úteis e comentários.">
+    <title>WDD 131 | Avaliação de Produto</title>
+    <link rel="stylesheet" href="estilos/formulario.css">
+    <script src="scripts/formulario.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Avaliação de produto</h1>
+        <p>Conte como foi sua experiência. Campos com * são obrigatórios.</p>
+    </header>
+
+    <main>
+        <form action="avaliacao.html" method="get">
+
+            <div class="campo">
+                <label for="produto">Nome do produto *</label>
+                <select id="produto" name="produto" required>
+                    <option value="" disabled selected>Selecione um Produto...</option>
+                </select>
+            </div>
+
+            <fieldset class="campo">
+                <legend>Classificação geral *</legend>
+                <div class="estrelas">
+                    <label for="nota1"><input type="radio" id="nota1" name="classificacao" value="1" required><span
+                            class="sr-only">1 estrela</span></label>
+                    <label for="nota2"><input type="radio" id="nota2" name="classificacao" value="2" required><span
+                            class="sr-only">2 estrelas</span></label>
+                    <label for="nota3"><input type="radio" id="nota3" name="classificacao" value="3" required><span
+                            class="sr-only">3 estrelas</span></label>
+                    <label for="nota4"><input type="radio" id="nota4" name="classificacao" value="4" required><span
+                            class="sr-only">4 estrelas</span></label>
+                    <label for="nota5"><input type="radio" id="nota5" name="classificacao" value="5" required><span
+                            class="sr-only">5 estrelas</span></label>
+                </div>
+            </fieldset>
+
+            <div class="campo">
+                <label for="data-instalacao">Data de instalação *</label>
+                <input type="date" id="data-instalacao" name="data-instalacao" required>
+            </div>
+
+            <fieldset class="campo">
+                <legend>Recursos úteis</legend>
+                <div class="opcoes">
+                    <label for="rec-durabilidade"><input type="checkbox" id="rec-durabilidade" name="recursos"
+                            value="durabilidade"> Durabilidade</label>
+                    <label for="rec-instalacao"><input type="checkbox" id="rec-instalacao" name="recursos"
+                            value="facilidade-de-instalacao"> Facilidade de instalação</label>
+                    <label for="rec-desempenho"><input type="checkbox" id="rec-desempenho" name="recursos"
+                            value="desempenho"> Desempenho</label>
+                    <label for="rec-design"><input type="checkbox" id="rec-design" name="recursos" value="design">
+                        Design</label>
+                </div>
+            </fieldset>
+
+            <div class="campo">
+                <label for="avaliacao">Avaliação escrita</label>
+                <textarea id="avaliacao" name="avaliacao" rows="5"
+                    placeholder="O que funcionou bem? O que poderia melhorar?"></textarea>
+            </div>
+
+            <div class="campo">
+                <label for="usuario">Nome de usuário</label>
+                <input type="text" id="usuario" name="usuario" autocomplete="nickname">
+            </div>
+
+            <input type="submit" value="Enviar avaliação">
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="ano"></span> | Raquel Macario | Brasil</p>
+        <p id="ultima-modificacao"></p>
+    </footer>
+</body>
+
+</html>
