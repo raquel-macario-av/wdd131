@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Guias de alimentação, saúde e rotina para gatos e formulário de interesse em adoção.">
+    <title>Cuidados e adoção | Bigode Atento</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="estilos/site.css">
+    <script src="scripts/site.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="barra">
+            <a class="marca" href="index.html"><img src="images/logo.svg" alt="" width="48" height="48"><span>Bigode
+                    Atento</span></a>
+            <button class="menu-botao" id="menu-botao" type="button" aria-expanded="false"
+                aria-controls="menu">Menu</button>
+            <nav id="menu" aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="racas.html">Raças</a></li>
+                    <li><a href="cuidados.html" aria-current="page">Cuidados e adoção</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Cuidados e adoção</h1>
+
+        <section id="cuidados" aria-labelledby="titulo-cuidados">
+            <h2 id="titulo-cuidados">Guias de cuidados</h2>
+            <details open>
+                <summary>Alimentação</summary>
+                <ul>
+                    <li>Ofereça ração completa e equilibrada, adequada à fase de vida: filhote, adulto ou idoso.</li>
+                    <li>Filhotes comem em várias pequenas refeições ao longo do dia. O veterinário indica a quantidade e
+                        a frequência ideais.</li>
+                    <li>Mantenha água fresca sempre disponível.</li>
+                    <li>Chocolate, cebola e alho fazem mal aos gatos. Lírios são plantas muito tóxicas e devem ficar
+                        longe deles.</li>
+                </ul>
+            </details>
+            <details>
+                <summary>Saúde</summary>
+                <ul>
+                    <li>Leve o gato ao veterinário regularmente, mesmo quando ele parece saudável.</li>
+                    <li>Siga a orientação do veterinário sobre vacinas e vermífugo.</li>
+                    <li>A castração ajuda a evitar ninhadas indesejadas e reduz fugas.</li>
+                    <li>Instale telas de proteção em janelas e varandas para evitar quedas.</li>
+                </ul>
+            </details>
+            <details>
+                <summary>Rotina e bem-estar</summary>
+                <ul>
+                    <li>Limpe a caixa de areia todos os dias. O ideal é ter uma caixa por gato e mais uma extra.</li>
+                    <li>Ofereça arranhadores, prateleiras e brincadeiras diárias para gastar energia.</li>
+                    <li>Sinais de estresse: esconder-se, comer menos, fazer xixi fora da caixa e lamber-se demais.</li>
+                    <li>Se esses sinais durarem, procure um veterinário.</li>
+                </ul>
+            </details>
+        </section>
+
+        <section id="adocao" aria-labelledby="titulo-adocao">
+            <h2 id="titulo-adocao">Quero adotar um gato</h2>
+            <p>Muitos gatos vivem mais de 15 anos, então adotar é um compromisso de longo prazo. Preencha o formulário
+                para registrar seu interesse.</p>
+
+            <form class="formulario" id="form-adocao">
+                <div>
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" autocomplete="name" required>
+                </div>
+                <div>
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+                <div>
+                    <label for="moradia">Tipo de moradia</label>
+                    <select id="moradia" name="moradia" required>
+                        <option value="">Selecione</option>
+                        <option value="apartamento">Apartamento</option>
+                        <option value="casa">Casa</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                </div>
+                <fieldset>
+                    <legend>Você tem outros animais em casa?</legend>
+                    <div class="opcao">
+                        <input type="radio" id="animais-sim" name="animais" value="sim" required>
+                        <label for="animais-sim">Sim</label>
+                    </div>
+                    <div class="opcao">
+                        <input type="radio" id="animais-nao" name="animais" value="não">
+                        <label for="animais-nao">Não</label>
+                    </div>
+                </fieldset>
+                <div class="opcao">
+                    <input type="checkbox" id="telas" name="telas" value="sim">
+                    <label for="telas">Minha casa tem telas de proteção nas janelas</label>
+                </div>
+                <div>
+                    <label for="motivo">Por que você quer adotar?</label>
+                    <textarea id="motivo" name="motivo" rows="4" required></textarea>
+                </div>
+                <button class="botao" type="submit">Enviar interesse</button>
+            </form>
+            <p class="mensagem" id="mensagem-adocao" role="status" hidden></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Bigode Atento</p>
+        <p><a href="referencias.html">Referências de imagens e textos</a></p>
+    </footer>
+</body>
+
+</html>

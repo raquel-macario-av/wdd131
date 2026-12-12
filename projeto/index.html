@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Bigode Atento: guia sobre raças, cuidados e adoção responsável de gatos.">
+    <title>Início | Bigode Atento</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="estilos/site.css">
+    <script src="scripts/site.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="barra">
+            <a class="marca" href="index.html"><img src="images/logo.svg" alt="" width="48" height="48"><span>Bigode
+                    Atento</span></a>
+            <button class="menu-botao" id="menu-botao" type="button" aria-expanded="false"
+                aria-controls="menu">Menu</button>
+            <nav id="menu" aria-label="Principal">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Início</a></li>
+                    <li><a href="racas.html">Raças</a></li>
+                    <li><a href="cuidados.html">Cuidados e adoção</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="destaque">
+            <div>
+                <h1>Bigode Atento</h1>
+                <p>Um guia para quem vive com gatos: conheça as raças, aprenda os cuidados do dia a dia e descubra como
+                    adotar com responsabilidade.</p>
+                <a class="botao" href="racas.html">Conheça as raças</a>
+            </div>
+            <img src="images/destaque.svg" alt="Ilustração de um gato preto com olhos âmbar" width="320" height="240">
+        </section>
+
+        <section class="dica" aria-labelledby="titulo-dica">
+            <h2 id="titulo-dica">Dica do dia</h2>
+            <p id="dica-texto">Carregando a dica de hoje...</p>
+            <button class="botao" id="nova-dica" type="button">Mostrar outra dica</button>
+        </section>
+
+        <section aria-labelledby="titulo-secoes">
+            <h2 id="titulo-secoes">O que você encontra aqui</h2>
+            <div class="cartoes">
+                <article class="cartao">
+                    <h3>Raças</h3>
+                    <p>Compare pelagem, porte e temperamento e salve suas favoritas.</p>
+                    <a href="racas.html">Ver galeria de raças</a>
+                </article>
+                <article class="cartao">
+                    <h3>Cuidados</h3>
+                    <p>Alimentação, saúde e rotina para manter seu gato bem.</p>
+                    <a href="cuidados.html#cuidados">Ler os guias</a>
+                </article>
+                <article class="cartao">
+                    <h3>Adoção</h3>
+                    <p>Registre seu interesse em adotar um gato.</p>
+                    <a href="cuidados.html#adocao">Preencher o formulário</a>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Bigode Atento</p>
+        <p><a href="referencias.html">Referências de imagens e textos</a></p>
+    </footer>
+</body>
+
+</html>

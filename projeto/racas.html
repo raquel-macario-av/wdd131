@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Galeria de raças de gatos com filtro por pelagem e lista de favoritas.">
+    <title>Raças | Bigode Atento</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="estilos/site.css">
+    <script src="scripts/site.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="barra">
+            <a class="marca" href="index.html"><img src="images/logo.svg" alt="" width="48" height="48"><span>Bigode
+                    Atento</span></a>
+            <button class="menu-botao" id="menu-botao" type="button" aria-expanded="false"
+                aria-controls="menu">Menu</button>
+            <nav id="menu" aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="racas.html" aria-current="page">Raças</a></li>
+                    <li><a href="cuidados.html">Cuidados e adoção</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Raças de gatos</h1>
+        <p>Use o filtro para escolher o tipo de pelagem e marque as raças que mais combinam com você. Suas favoritas
+            ficam salvas neste navegador.</p>
+
+        <form class="filtros" id="filtros" aria-label="Filtros da galeria">
+            <div>
+                <label for="filtro-pelagem">Pelagem</label>
+                <select id="filtro-pelagem" name="pelagem">
+                    <option value="todas">Todas</option>
+                    <option value="curta">Curta</option>
+                    <option value="longa">Longa</option>
+                </select>
+            </div>
+            <div class="opcao">
+                <input type="checkbox" id="filtro-favoritas" name="favoritas">
+                <label for="filtro-favoritas">Mostrar só favoritas</label>
+            </div>
+        </form>
+
+        <p id="contagem" role="status"></p>
+        <div class="galeria" id="galeria"></div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Bigode Atento</p>
+        <p><a href="referencias.html">Referências de imagens e textos</a></p>
+    </footer>
+</body>
+
+</html>
